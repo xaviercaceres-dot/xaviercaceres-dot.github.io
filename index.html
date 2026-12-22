@@ -1,0 +1,497 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Xavier Francisco Caceres | Carta de Presentación</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --bg-dark: #050b14;
+        --bg-card: #0d1b2a;
+        --primary: #0066ff;
+        --accent: #00d4ff;
+        --text-light: #e0f2fe;
+        --text-muted: #94a3b8;
+      }
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "Poppins", sans-serif;
+      }
+      body {
+        background-color: var(--bg-dark);
+        color: var(--text-light);
+        line-height: 1.6;
+        overflow-x: hidden;
+      }
+
+      nav {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 1rem 2rem;
+        background: rgba(5, 11, 20, 0.85);
+        backdrop-filter: blur(10px);
+        position: sticky;
+        top: 0;
+        z-index: 100;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+      }
+      nav .logo {
+        font-weight: 700;
+        color: var(--accent);
+        letter-spacing: 1px;
+      }
+      nav ul {
+        display: flex;
+        gap: 1.5rem;
+        list-style: none;
+      }
+      nav a {
+        color: var(--text-light);
+        text-decoration: none;
+        font-size: 0.9rem;
+        transition: color 0.3s;
+      }
+      nav a:hover {
+        color: var(--accent);
+      }
+
+      header {
+        min-height: 85vh;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        padding: 2rem;
+        background: radial-gradient(
+          circle at center,
+          #0a2a4a 0%,
+          var(--bg-dark) 70%
+        );
+      }
+      .badge {
+        background: rgba(0, 212, 255, 0.1);
+        border: 1px solid var(--accent);
+        color: var(--accent);
+        padding: 0.4rem 1rem;
+        border-radius: 50px;
+        font-size: 0.85rem;
+        letter-spacing: 1px;
+        margin-bottom: 1.5rem;
+        text-transform: uppercase;
+      }
+      h1 {
+        font-size: 3rem;
+        font-weight: 700;
+        margin-bottom: 1rem;
+        background: linear-gradient(90deg, #fff, var(--accent));
+        -webkit-background-clip: text;
+        background-clip: text;
+        -webkit-text-fill-color: transparent;
+      }
+      .subtitle {
+        font-size: 1.1rem;
+        color: var(--text-muted);
+        max-width: 750px;
+        margin-bottom: 2rem;
+      }
+      .cta-buttons {
+        display: flex;
+        gap: 1rem;
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+      .btn {
+        padding: 0.8rem 1.8rem;
+        border-radius: 8px;
+        text-decoration: none;
+        font-weight: 600;
+        transition: all 0.3s ease;
+        display: inline-flex;
+        align-items: center;
+        gap: 0.5rem;
+      }
+      .btn-primary {
+        background: var(--primary);
+        color: white;
+        box-shadow: 0 0 20px rgba(0, 102, 255, 0.4);
+      }
+      .btn-primary:hover {
+        background: #0052cc;
+        transform: translateY(-2px);
+      }
+      .btn-outline {
+        border: 1px solid var(--accent);
+        color: var(--accent);
+      }
+      .btn-outline:hover {
+        background: rgba(0, 212, 255, 0.1);
+      }
+
+      .container {
+        max-width: 1100px;
+        margin: 0 auto;
+        padding: 4rem 2rem;
+      }
+      h2 {
+        font-size: 2rem;
+        text-align: center;
+        margin-bottom: 1rem;
+        color: #fff;
+      }
+      .section-desc {
+        text-align: center;
+        color: var(--text-muted);
+        margin-bottom: 3rem;
+        max-width: 800px;
+        margin-left: auto;
+        margin-right: auto;
+      }
+
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 2rem;
+      }
+      .card {
+        background: var(--bg-card);
+        border: 1px solid rgba(0, 212, 255, 0.15);
+        border-radius: 16px;
+        padding: 2rem;
+        transition:
+          transform 0.3s ease,
+          border-color 0.3s ease;
+      }
+      .card:hover {
+        transform: translateY(-5px);
+        border-color: var(--accent);
+      }
+      .card h3 {
+        font-size: 1.3rem;
+        margin-bottom: 1rem;
+        color: var(--accent);
+      }
+      .card ul {
+        list-style: none;
+        color: var(--text-muted);
+        font-size: 0.95rem;
+      }
+      .card ul li {
+        margin-bottom: 0.6rem;
+        padding-left: 1.2rem;
+        position: relative;
+      }
+      .card ul li::before {
+        content: "▹";
+        color: var(--accent);
+        position: absolute;
+        left: 0;
+      }
+
+      .project-card {
+        background: linear-gradient(135deg, #0d1b2a, #06101a);
+        border: 1px solid rgba(0, 212, 255, 0.15);
+        border-radius: 16px;
+        padding: 2rem;
+        transition: all 0.3s ease;
+        display: flex;
+        flex-direction: column;
+      }
+      .project-card:hover {
+        border-color: var(--accent);
+        transform: translateY(-5px);
+      }
+      .project-card h3 {
+        color: var(--accent);
+        margin-bottom: 0.5rem;
+      }
+      .project-card p {
+        color: var(--text-muted);
+        font-size: 0.95rem;
+        margin-bottom: 1rem;
+        flex-grow: 1;
+      }
+      .tags {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.5rem;
+        margin-bottom: 1rem;
+      }
+      .tag {
+        background: rgba(0, 212, 255, 0.1);
+        color: var(--accent);
+        padding: 0.2rem 0.7rem;
+        border-radius: 50px;
+        font-size: 0.8rem;
+      }
+      .project-link {
+        color: var(--accent);
+        text-decoration: none;
+        font-size: 0.9rem;
+        font-weight: 600;
+        align-self: flex-start;
+      }
+      .project-link:hover {
+        text-decoration: underline;
+      }
+
+      .contact-box {
+        background: linear-gradient(135deg, #0d1b2a, #06101a);
+        border: 1px solid var(--accent);
+        border-radius: 16px;
+        padding: 3rem;
+        text-align: center;
+        margin-top: 2rem;
+      }
+      .contact-box h2 {
+        margin-bottom: 1rem;
+      }
+      .contact-info {
+        display: flex;
+        justify-content: center;
+        gap: 2rem;
+        flex-wrap: wrap;
+        margin: 2rem 0;
+        font-size: 1rem;
+      }
+      .contact-info a {
+        color: var(--accent);
+        text-decoration: none;
+      }
+
+      footer {
+        text-align: center;
+        padding: 2rem;
+        color: var(--text-muted);
+        font-size: 0.85rem;
+        border-top: 1px solid rgba(255, 255, 255, 0.05);
+      }
+
+      @media (max-width: 600px) {
+        h1 {
+          font-size: 2.2rem;
+        }
+        nav ul {
+          display: none;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <nav>
+      <div class="logo">XFC</div>
+      <ul>
+        <li><a href="#presentacion">Presentación</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#proyectos">Proyectos</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+
+    <!-- 1. PRESENTACIÓN -->
+    <header id="presentacion">
+      <div class="badge">Estudiante Avanzado de Ingeniería en Sistemas</div>
+      <h1>Xavier Francisco Caceres</h1>
+      <p class="subtitle">
+        En camino hacia la ciberseguridad ofensiva y defensiva. Combino mi
+        formación como estudiante avanzado de Ingeniería en Sistemas con
+        desarrollo full-stack y prácticas de DevSecOps. Actualmente en proceso
+        de aprendizaje en <strong>Purple Team</strong> y
+        <strong>DevSecOps</strong>, con experiencia práctica en despliegues
+        contenerizados, automatización y desarrollo seguro. Busco aportar
+        compromiso, curiosidad y capacidad de adaptación al equipo de
+        <strong>Scube</strong>.
+      </p>
+      <div class="cta-buttons">
+        <a href="#proyectos" class="btn btn-primary">Ver mis proyectos</a>
+        <a
+          href="https://github.com/xaviercaceres-dot"
+          target="_blank"
+          class="btn btn-outline"
+          >Ver mi GitHub</a
+        >
+      </div>
+    </header>
+
+    <!-- 2. SKILLS -->
+    <section class="container" id="skills">
+      <h2>Áreas de Conocimiento en Desarrollo</h2>
+      <p class="section-desc">
+        Tecnologías y herramientas que aplico en mis proyectos y que estoy
+        profundizando, alineadas con las ofertas de Scube.
+      </p>
+
+      <div class="grid">
+        <div class="card">
+          <h3>🔧 DevSecOps & Automatización</h3>
+          <ul>
+            <li>Control de versiones con Git y GitHub</li>
+            <li>Contenedores y orquestación con Docker Compose</li>
+            <li>
+              Despliegue de aplicaciones con Nginx y SQL Server en contenedores
+            </li>
+            <li>
+              Hardening básico, aislamiento de redes y límites de recursos
+            </li>
+            <li>Fundamentos de CI/CD (Jenkins, GitHub Actions)</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>🛡️ Ciberseguridad & Purple Team</h3>
+          <ul>
+            <li>Autenticación JWT y control de acceso por roles (RBAC)</li>
+            <li>Monitoreo de red con Nmap y automatización con Bash</li>
+            <li>Integración con APIs (Telegram API) para alertas</li>
+            <li>Estudio de marcos MITRE ATT&CK, NIST y OWASP</li>
+            <li>Nociones de Kali Linux, Metasploit y análisis de logs</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>🚀 Desarrollo & Habilidades Transversales</h3>
+          <ul>
+            <li>Backend con ASP.NET Core y arquitectura en capas</li>
+            <li>
+              Frontend con React, Vite, Tailwind CSS y Screaming Architecture
+            </li>
+            <li>Principios SOLID y buenas prácticas de desarrollo seguro</li>
+            <li>Estudiante avanzado de Ingeniería en Sistemas</li>
+            <li>Inglés técnico y aprendizaje autodidacta constante</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. PROYECTOS -->
+    <section class="container" id="proyectos">
+      <h2>Proyectos y Laboratorios</h2>
+      <p class="section-desc">
+        Repositorios destacados de mi GitHub que demuestran mis habilidades
+        técnicas y mi enfoque en seguridad y despliegue.
+      </p>
+
+      <div class="grid">
+        <div class="project-card">
+          <h3>🏥 medportal-api</h3>
+          <p>
+            API RESTful para gestión de turnos médicos desarrollada en ASP.NET
+            Core con arquitectura en capas, autenticación JWT y autorización
+            basada en roles.
+          </p>
+          <div class="tags">
+            <span class="tag">ASP.NET Core</span>
+            <span class="tag">JWT</span>
+            <span class="tag">Arquitectura en capas</span>
+          </div>
+          <a
+            href="https://github.com/xaviercaceres-dot/medportal-api"
+            target="_blank"
+            class="project-link"
+            >Ver en GitHub →</a
+          >
+        </div>
+
+        <div class="project-card">
+          <h3>💻 medportal-web</h3>
+          <p>
+            Plataforma de gestión de turnos médicos desarrollada en React, Vite
+            y Tailwind CSS con Screaming Architecture, Principios SOLID y
+            control de acceso por roles (RBAC).
+          </p>
+          <div class="tags">
+            <span class="tag">React</span>
+            <span class="tag">Vite</span>
+            <span class="tag">Tailwind CSS</span>
+            <span class="tag">RBAC</span>
+          </div>
+          <a
+            href="https://github.com/xaviercaceres-dot/medportal-web"
+            target="_blank"
+            class="project-link"
+            >Ver en GitHub →</a
+          >
+        </div>
+
+        <div class="project-card">
+          <h3>📡 Network-Watchdog</h3>
+          <p>
+            Script en Bash para monitoreo de red utilizando Nmap y la API de
+            Telegram para el envío de alertas automatizadas.
+          </p>
+          <div class="tags">
+            <span class="tag">Bash</span>
+            <span class="tag">Nmap</span>
+            <span class="tag">Telegram API</span>
+          </div>
+          <a
+            href="https://github.com/xaviercaceres-dot/Network-Watchdog"
+            target="_blank"
+            class="project-link"
+            >Ver en GitHub →</a
+          >
+        </div>
+
+        <div class="project-card">
+          <h3>🚀 medportal-deploy</h3>
+          <p>
+            Orquestación con Docker Compose para desplegar MedPortal (SQL
+            Server, API .NET y React/Nginx) con aislamiento de redes, límites de
+            recursos y hardening básico.
+          </p>
+          <div class="tags">
+            <span class="tag">Docker Compose</span>
+            <span class="tag">SQL Server</span>
+            <span class="tag">Nginx</span>
+            <span class="tag">Hardening</span>
+          </div>
+          <a
+            href="https://github.com/xaviercaceres-dot/medportal-deploy"
+            target="_blank"
+            class="project-link"
+            >Ver en GitHub →</a
+          >
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. CONTACTO -->
+    <section class="container" id="contacto">
+      <div class="contact-box">
+        <h2>Hablemos</h2>
+        <p style="color: var(--text-muted); margin-bottom: 1rem">
+          Estoy listo para demostrar mi potencial y seguir creciendo.
+        </p>
+        <div class="contact-info">
+          <span
+            >📧
+            <a href="mailto:xaviercaceres03@gmail.com"
+              >xaviercaceres03@gmail.com</a
+            ></span
+          >
+          <span>📱 3813385121</span>
+          <span
+            >💼
+            <a
+              href="https://github.com/xaviercaceres-dot"
+              target="_blank"
+              rel="noopener"
+              >GitHub</a
+            ></span
+          >
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <p>© 2026 Xavier Francisco Caceres</p>
+    </footer>
+  </body>
+</html>
